@@ -1,0 +1,15 @@
+C:\Users\dfp00\OneDrive\Escritorio\APIhl\obj\Debug\net10.0\APIhl.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dfp00\OneDrive\Escritorio\APIhl\obj\Debug\net10.0\APIhl.AssemblyInfoInputs.cache
+C:\Users\dfp00\OneDrive\Escritorio\APIhl\obj\Debug\net10.0\APIhl.AssemblyInfo.cs
+C:\Users\dfp00\OneDrive\Escritorio\APIhl\obj\Debug\net10.0\APIhl.csproj.CoreCompileInputs.cache
+C:\Users\dfp00\OneDrive\Escritorio\APIhl\obj\Debug\net10.0\APIhl.sourcelink.json
+C:\Users\dfp00\OneDrive\Escritorio\APIhl\bin\Debug\net10.0\APIhl.exe
+C:\Users\dfp00\OneDrive\Escritorio\APIhl\bin\Debug\net10.0\APIhl.deps.json
+C:\Users\dfp00\OneDrive\Escritorio\APIhl\bin\Debug\net10.0\APIhl.runtimeconfig.json
+C:\Users\dfp00\OneDrive\Escritorio\APIhl\bin\Debug\net10.0\APIhl.dll
+C:\Users\dfp00\OneDrive\Escritorio\APIhl\bin\Debug\net10.0\APIhl.pdb
+C:\Users\dfp00\OneDrive\Escritorio\APIhl\obj\Debug\net10.0\APIhl.dll
+C:\Users\dfp00\OneDrive\Escritorio\APIhl\obj\Debug\net10.0\refint\APIhl.dll
+C:\Users\dfp00\OneDrive\Escritorio\APIhl\obj\Debug\net10.0\APIhl.pdb
+C:\Users\dfp00\OneDrive\Escritorio\APIhl\obj\Debug\net10.0\APIhl.genruntimeconfig.cache
+C:\Users\dfp00\OneDrive\Escritorio\APIhl\obj\Debug\net10.0\ref\APIhl.dll
